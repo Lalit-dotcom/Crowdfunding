@@ -39,6 +39,14 @@ module.exports = {
   },
   solidity: {
     version: "0.8.23",
+    defaultNetwork: 'sepolia',
+    networks: {
+      hardhat: {},
+      sepolia: {
+        url: 'https://eth-sepolia.g.alchemy.com/v2/BSUYR_kxOANeMmISwKkLp',
+        accounts: [`0x${process.env.PRIVATE_KEY}`]
+      }
+    },
     settings: {
       optimizer: {
         enabled: true,
